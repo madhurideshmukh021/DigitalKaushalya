@@ -1,0 +1,604 @@
+<!DOCTYPE html>
+<html lang="mr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>डिजिटल कौशल्य (digitalkaushalya.in) - घरबसल्या शिका १३ डिजिटल स्किल्स</title>
+  <meta name="description" content="विद्यार्थी, गृहिणी, नोकरी करणारे आणि सर्वांसाठी घरबसल्या मोबाईलवर १३ डिजिटल स्किल्स शिकून आत्मनिर्भर बनण्याची सुवर्णसंधी." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Devanagari:wght@400;600;700;800&display=swap" rel="stylesheet" />
+
+  <!-- Meta Pixel Code -->
+  <script>
+    !function(f,b,e,v,n,t,s)
+    {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+    n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+    if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+    n.queue=[];t=b.createElement(e);t.async=!0;
+    t.src=v;s=b.getElementsByTagName(e)[0];
+    s.parentNode.insertBefore(t,s)}(window, document,'script',
+    'https://connect.facebook.net/en_US/fbevents.js');
+    fbq('init', '2056228948353060');
+    fbq('track', 'PageView');
+  </script>
+  <noscript>
+    <img height="1" width="1" style="display:none"
+      src="https://www.facebook.com/tr?id=2056228948353060&ev=PageView&noscript=1"
+    />
+  </noscript>
+  <!-- End Meta Pixel Code -->
+
+  <style>
+    :root {
+      --navy-dark: #0A192F;
+      --navy-card: #112240;
+      --navy-light: #1D3557;
+      --gold: #D4AF37;
+      --gold-light: #F3E5AB;
+      --text-white: #F8F9FA;
+      --text-muted: #CBD5E1;
+      --wa-green: #25D366;
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Noto Sans Devanagari', sans-serif;
+    }
+
+    body {
+      background-color: var(--navy-dark);
+      color: var(--text-white);
+      line-height: 1.6;
+      padding-bottom: 80px;
+    }
+
+    .container {
+      max-width: 960px;
+      margin: 0 auto;
+      padding: 0 18px;
+    }
+
+    header {
+      background: rgba(10, 25, 47, 0.95);
+      border-bottom: 1px solid rgba(212, 175, 55, 0.3);
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      backdrop-filter: blur(8px);
+    }
+
+    .nav-wrap {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      position: relative;
+      padding: 12px 0;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      text-decoration: none;
+      color: var(--gold-light);
+    }
+
+    .dk-logo {
+      width: 44px;
+      height: 44px;
+      border-radius: 50%;
+      border: 2px solid var(--gold);
+      background: radial-gradient(circle, #1D3557 0%, #0A192F 100%);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: 800;
+      font-size: 16px;
+      color: var(--gold);
+      overflow: hidden;
+      box-shadow: 0 0 10px rgba(212, 175, 55, 0.35);
+    }
+
+    .dk-logo img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    .brand-name {
+      font-size: 20px;
+      font-weight: 700;
+      color: var(--gold-light);
+    }
+
+    .nav-cta {
+      position: absolute;
+      right: 0;
+      background: linear-gradient(135deg, var(--gold), #B8860B);
+      color: var(--navy-dark);
+      text-decoration: none;
+      padding: 8px 14px;
+      border-radius: 25px;
+      font-size: 14px;
+      font-weight: 700;
+      transition: transform 0.2s ease;
+    }
+
+    .nav-cta:hover {
+      transform: scale(1.04);
+    }
+
+    @media (max-width: 500px) {
+      .nav-cta {
+        display: none;
+      }
+    }
+
+    .hero {
+      padding: 42px 0 28px;
+      text-align: center;
+      background: radial-gradient(circle at top center, rgba(212, 175, 55, 0.14), transparent 65%);
+    }
+
+    .badge {
+      display: inline-block;
+      border: 1px solid var(--gold);
+      color: var(--gold-light);
+      background: rgba(212, 175, 55, 0.1);
+      padding: 5px 14px;
+      border-radius: 20px;
+      font-size: 13px;
+      font-weight: 600;
+      margin-bottom: 18px;
+    }
+
+    .hero h1 {
+      font-size: clamp(26px, 5vw, 40px);
+      font-weight: 800;
+      line-height: 1.35;
+      color: var(--gold-light);
+      margin-bottom: 16px;
+    }
+
+    .hero p {
+      font-size: 16px;
+      color: var(--text-muted);
+      max-width: 650px;
+      margin: 0 auto 24px;
+    }
+
+    .btn-gold {
+      display: inline-block;
+      background: linear-gradient(135deg, #F3E5AB 0%, #D4AF37 50%, #B8860B 100%);
+      color: var(--navy-dark);
+      text-decoration: none;
+      font-size: 17px;
+      font-weight: 800;
+      padding: 14px 28px;
+      border-radius: 30px;
+      box-shadow: 0 6px 20px rgba(212, 175, 55, 0.35);
+      transition: transform 0.2s ease, box-shadow 0.2s ease;
+    }
+
+    .btn-gold:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 8px 25px rgba(212, 175, 55, 0.5);
+    }
+
+    /* Video Section */
+    .video-wrap {
+      max-width: 340px;
+      margin: 0 auto 22px;
+      border: 2px solid var(--gold);
+      border-radius: 14px;
+      overflow: hidden;
+      box-shadow: 0 6px 24px rgba(212, 175, 55, 0.28);
+      background: #000;
+    }
+
+    .video-wrap iframe {
+      display: block;
+      width: 100%;
+      height: 600px;
+      border: 0;
+    }
+
+    section {
+      padding: 34px 0;
+    }
+
+    .section-title {
+      text-align: center;
+      font-size: 24px;
+      font-weight: 700;
+      color: var(--gold-light);
+      margin-bottom: 24px;
+      position: relative;
+    }
+
+    .section-title::after {
+      content: "";
+      display: block;
+      width: 60px;
+      height: 3px;
+      background: var(--gold);
+      margin: 8px auto 0;
+      border-radius: 2px;
+    }
+
+    .cards-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+      gap: 16px;
+    }
+
+    .card {
+      background: var(--navy-card);
+      border: 1px solid rgba(212, 175, 55, 0.25);
+      border-radius: 14px;
+      padding: 20px;
+      text-align: center;
+      transition: border-color 0.25s ease, transform 0.25s ease;
+    }
+
+    .card:hover {
+      border-color: var(--gold);
+      transform: translateY(-3px);
+    }
+
+    .card-icon {
+      font-size: 30px;
+      margin-bottom: 10px;
+    }
+
+    .card h3 {
+      font-size: 17px;
+      color: var(--gold-light);
+      margin-bottom: 6px;
+    }
+
+    .card p {
+      font-size: 14px;
+      color: var(--text-muted);
+    }
+
+    .skills-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 12px;
+    }
+
+    @media (min-width: 700px) {
+      .skills-grid {
+        grid-template-columns: repeat(3, 1fr);
+      }
+    }
+
+    .skill-item {
+      background: var(--navy-card);
+      border-left: 3px solid var(--gold);
+      border-radius: 8px;
+      padding: 12px 14px;
+      font-size: 15px;
+      font-weight: 600;
+      color: var(--text-white);
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .skill-num {
+      color: var(--gold);
+      font-weight: 800;
+      font-size: 13px;
+    }
+
+    .req-box {
+      background: linear-gradient(135deg, var(--navy-card), var(--navy-light));
+      border: 1px solid var(--gold);
+      border-radius: 16px;
+      padding: 24px 20px;
+      text-align: center;
+    }
+
+    .req-list {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 14px;
+      margin-top: 16px;
+    }
+
+    .req-pill {
+      background: rgba(10, 25, 47, 0.7);
+      border: 1px solid rgba(212, 175, 55, 0.45);
+      color: var(--gold-light);
+      padding: 8px 16px;
+      border-radius: 25px;
+      font-size: 14px;
+      font-weight: 600;
+    }
+
+    .faq-list {
+      max-width: 720px;
+      margin: 0 auto;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    .faq-item {
+      background: var(--navy-card);
+      border: 1px solid rgba(212, 175, 55, 0.25);
+      border-radius: 10px;
+      overflow: hidden;
+    }
+
+    .faq-question {
+      width: 100%;
+      background: none;
+      border: none;
+      color: var(--gold-light);
+      text-align: left;
+      padding: 16px;
+      font-size: 16px;
+      font-weight: 600;
+      cursor: pointer;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .faq-answer {
+      max-height: 0;
+      overflow: hidden;
+      transition: max-height 0.3s ease;
+      padding: 0 16px;
+      color: var(--text-muted);
+      font-size: 14px;
+    }
+
+    .faq-item.active .faq-answer {
+      max-height: 150px;
+      padding-bottom: 16px;
+    }
+
+    .final-cta {
+      text-align: center;
+      background: var(--navy-card);
+      border: 1px solid rgba(212, 175, 55, 0.3);
+      border-radius: 16px;
+      padding: 32px 20px;
+      margin-top: 10px;
+    }
+
+    footer {
+      text-align: center;
+      padding: 28px 0 14px;
+      font-size: 13px;
+      color: var(--text-muted);
+      border-top: 1px solid rgba(212, 175, 55, 0.2);
+      margin-top: 30px;
+    }
+
+    .sticky-bar {
+      position: fixed;
+      bottom: 0;
+      left: 0;
+      right: 0;
+      background: rgba(10, 25, 47, 0.96);
+      border-top: 1px solid var(--gold);
+      padding: 10px 16px;
+      display: flex;
+      justify-content: center;
+      z-index: 200;
+    }
+
+    .sticky-bar a {
+      width: 100%;
+      max-width: 480px;
+      text-align: center;
+      background: var(--wa-green);
+      color: #052e16;
+      text-decoration: none;
+      font-weight: 800;
+      font-size: 16px;
+      padding: 12px;
+      border-radius: 30px;
+      box-shadow: 0 4px 14px rgba(37, 211, 102, 0.35);
+    }
+
+    @media (min-width: 768px) {
+      .sticky-bar {
+        display: none;
+      }
+      body {
+        padding-bottom: 0;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="container nav-wrap">
+      <a href="#" class="brand">
+        <div class="dk-logo">
+          <img src="dk-logo.png" alt="DK" onerror="this.style.display='none'; this.parentElement.textContent='DK';" />
+        </div>
+        <span class="brand-name">डिजिटल कौशल्य</span>
+      </a>
+      <a href="https://wa.me/917741048772?text=%E0%A4%A8%E0%A4%AE%E0%A4%B8%E0%A5%8D%E0%A4%95%E0%A4%BE%E0%A4%B0,%20%E0%A4%AE%E0%A4%B2%E0%A4%BE%20%E0%A4%A1%E0%A4%BF%E0%A4%9C%E0%A4%BF%E0%A4%9F%E0%A4%B2%20%E0%A4%95%E0%A5%8C%E0%A4%B6%E0%A4%B2%E0%A5%8D%E0%A4%AF%20%E0%A4%AC%E0%A5%85%E0%A4%9A%E0%A4%9A%E0%A5%80%20%E0%A4%AE%E0%A4%BE%E0%A4%B9%E0%A4%BF%E0%A4%A4%E0%A5%80%20%E0%A4%B9%E0%A4%B5%E0%A5%80%20%E0%A4%86%E0%A4%B9%E0%A5%87." class="nav-cta wa-track" target="_blank" rel="noopener">व्हॉट्सॲप करा</a>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <span class="badge">✨ विद्यार्थी, गृहिणी व सर्वांसाठी खास बॅच</span>
+      <h1>घरबसल्या मोबाईलवर शिका १३ डिजिटल स्किल्स आणि बना आत्मनिर्भर!</h1>
+      <p>सुरुवातीसाठी फक्त ३ गोष्टी लागतात: मराठी वाचन/लेखन, एक स्मार्टफोन, आणि दिवसाचा फक्त १ तास.</p>
+      <a href="https://wa.me/917741048772?text=%E0%A4%A8%E0%A4%AE%E0%A4%B8%E0%A5%8D%E0%A4%95%E0%A4%BE%E0%A4%B0,%20%E0%A4%AE%E0%A4%B2%E0%A4%BE%20%E0%A4%A1%E0%A4%BF%E0%A4%9C%E0%A4%BF%E0%A4%9F%E0%A4%B2%20%E0%A4%95%E0%A5%8C%E0%A4%B6%E0%A4%B2%E0%A5%8D%E0%A4%AF%20%E0%A4%AC%E0%A5%85%E0%A4%9A%E0%A4%9A%E0%A5%80%20%E0%A4%AE%E0%A4%BE%E0%A4%B9%E0%A4%BF%E0%A4%A4%E0%A5%80%20%E0%A4%B9%E0%A4%B5%E0%A5%80%20%E0%A4%86%E0%A4%B9%E0%A5%87." class="btn-gold wa-track" target="_blank" rel="noopener">
+        📲 व्हॉट्सॲपवर बॅचची माहिती घ्या
+      </a>
+    </section>
+
+    <!-- YouTube Video Section -->
+    <section style="text-align: center;">
+      <h2 class="section-title">फक्त ३ मिनिटांत पूर्ण माहिती पहा 👇</h2>
+      <div class="video-wrap">
+        <iframe
+          src="https://www.youtube.com/embed/xZFwSpTjvOo"
+          title="Your Future Mantra म्हणजे काय? - Digital Kaushalya"
+          referrerpolicy="strict-origin-when-cross-origin"
+          allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+          allowfullscreen>
+        </iframe>
+      </div>
+      <a href="https://wa.me/917741048772?text=%E0%A4%A8%E0%A4%AE%E0%A4%B8%E0%A5%8D%E0%A4%95%E0%A4%BE%E0%A4%B0,%20%E0%A4%AE%E0%A5%80%20%E0%A4%B5%E0%A5%8D%E0%A4%B9%E0%A4%BF%E0%A4%A1%E0%A4%BF%E0%A4%93%20%E0%A4%AA%E0%A4%BE%E0%A4%B9%E0%A4%BF%E0%A4%B2%E0%A4%BE.%20%E0%A4%AE%E0%A4%B2%E0%A4%BE%20%E0%A4%AC%E0%A5%85%E0%A4%9A%E0%A4%9A%E0%A5%80%20%E0%A4%AE%E0%A4%BE%E0%A4%B9%E0%A4%BF%E0%A4%A4%E0%A5%80%20%E0%A4%B9%E0%A4%B5%E0%A5%80%20%E0%A4%86%E0%A4%B9%E0%A5%87." class="btn-gold wa-track" target="_blank" rel="noopener">
+        💬 व्हिडिओ पाहिला, माहिती हवी आहे
+      </a>
+    </section>
+
+    <section>
+      <h2 class="section-title">हे प्रशिक्षण कोणासाठी आहे?</h2>
+      <div class="cards-grid">
+        <div class="card">
+          <div class="card-icon">⏰</div>
+          <h3>लवचिक वेळ</h3>
+          <p>नोकरी, शिक्षण किंवा घरातील कामे सांभाळून तुमच्या सोयीनुसार शिका.</p>
+        </div>
+        <div class="card">
+          <div class="card-icon">💪</div>
+          <h3>स्वतःची ओळख</h3>
+          <p>डिजिटल स्किल्स शिकून आर्थिक स्वावलंबनाकडे पहिले पाऊल टाका.</p>
+        </div>
+        <div class="card">
+          <div class="card-icon">📱</div>
+          <h3>मोबाईलवरूनच शिका</h3>
+          <p>लॅपटॉपची गरज नाही; सर्व प्रशिक्षण तुमच्या मोबाईलवर पूर्ण करता येते.</p>
+        </div>
+        <div class="card">
+          <div class="card-icon">🗣️</div>
+          <h3>सोप्या मराठी भाषेत</h3>
+          <p>अवघड इंग्रजी शब्द नाहीत; अगदी शून्यापासून सोप्या मराठीत मार्गदर्शन.</p>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <h2 class="section-title">तुम्ही काय शिकाल? (१३ डिजिटल स्किल्स)</h2>
+      <div class="skills-grid">
+        <div class="skill-item"><span class="skill-num">01</span> Canva डिझायनिंग</div>
+        <div class="skill-item"><span class="skill-num">02</span> ग्राफिक डिझायनिंग</div>
+        <div class="skill-item"><span class="skill-num">03</span> मोबाईल व्हिडिओ एडिटिंग</div>
+        <div class="skill-item"><span class="skill-num">04</span> PC व्हिडिओ एडिटिंग</div>
+        <div class="skill-item"><span class="skill-num">05</span> ब्लॉगिंग</div>
+        <div class="skill-item"><span class="skill-num">06</span> कॉपीरायटिंग</div>
+        <div class="skill-item"><span class="skill-num">07</span> कंटेंट रायटिंग</div>
+        <div class="skill-item"><span class="skill-num">08</span> इंस्टाग्राम मार्केटिंग</div>
+        <div class="skill-item"><span class="skill-num">09</span> मेटा ॲड्स (Meta Ads)</div>
+        <div class="skill-item"><span class="skill-num">10</span> AI टूल्स</div>
+        <div class="skill-item"><span class="skill-num">11</span> ड्रॉपशिपिंग</div>
+        <div class="skill-item"><span class="skill-num">12</span> क्लाउड किचन मॅनेजमेंट</div>
+        <div class="skill-item"><span class="skill-num">13</span> फ्रीलान्सिंग</div>
+      </div>
+    </section>
+
+    <section>
+      <div class="req-box">
+        <h2 style="color: var(--gold-light); font-size: 22px;">सुरुवातीसाठी फक्त ३ गोष्टी आवश्यक</h2>
+        <div class="req-list">
+          <span class="req-pill">✅ मराठी वाचन व लेखन</span>
+          <span class="req-pill">📱 एक स्मार्टफोन</span>
+          <span class="req-pill">⏳ रोजचा फक्त १ तास</span>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <h2 class="section-title">नेहमी विचारले जाणारे प्रश्न</h2>
+      <div class="faq-list">
+        <div class="faq-item">
+          <button class="faq-question">
+            <span>लॅपटॉप असणे गरजेचे आहे का?</span>
+            <span>+</span>
+          </button>
+          <div class="faq-answer">
+            नाही. तुम्ही हे संपूर्ण प्रशिक्षण तुमच्या स्मार्टफोनवरून सहज शिकू शकता आणि सराव करू शकता.
+          </div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-question">
+            <span>प्रशिक्षण कोणत्या भाषेत आहे?</span>
+            <span>+</span>
+          </button>
+          <div class="faq-answer">
+            सर्व प्रशिक्षण अगदी सोप्या मराठी आणि हिंदी भाषेत आहे, त्यामुळे नवशिक्यांनाही सहज समजते.
+          </div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-question">
+            <span>रोज किती वेळ द्यावा लागेल?</span>
+            <span>+</span>
+          </button>
+          <div class="faq-answer">
+            तुमच्या दिवसातील फक्त १ तास दिला तरी तुम्ही हळूहळू सर्व १३ डिजिटल स्किल्स शिकू शकता.
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="final-cta">
+      <h2 style="color: var(--gold-light); font-size: 22px; margin-bottom: 10px;">
+        पुढील बॅचमध्ये तुमची सीट आजच आरक्षित करा!
+      </h2>
+      <p style="color: var(--text-muted); margin-bottom: 20px;">
+        फी, वेळ आणि संपूर्ण अभ्यासक्रमाची माहिती थेट व्हॉट्सॲपवर मिळवा.
+      </p>
+      <a href="https://wa.me/917741048772?text=%E0%A4%A8%E0%A4%AE%E0%A4%B8%E0%A5%8D%E0%A4%95%E0%A4%BE%E0%A4%B0,%20%E0%A4%AE%E0%A4%B2%E0%A4%BE%20%E0%A4%A1%E0%A4%BF%E0%A4%9C%E0%A4%BF%E0%A4%9F%E0%A4%B2%20%E0%A4%95%E0%A5%8C%E0%A4%B6%E0%A4%B2%E0%A5%8D%E0%A4%AF%20%E0%A4%AC%E0%A5%85%E0%A4%9A%E0%A4%9A%E0%A5%80%20%E0%A4%AE%E0%A4%BE%E0%A4%B9%E0%A4%BF%E0%A4%A4%E0%A5%80%20%E0%A4%B9%E0%A4%B5%E0%A5%80%20%E0%A4%86%E0%A4%B9%E0%A5%87." class="btn-gold wa-track" target="_blank" rel="noopener">
+        व्हॉट्सॲपवर मेसेज करा
+      </a>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      © 2026 डिजिटल कौशल्य (digitalkaushalya.in) | @madhurideshmukh021
+    </div>
+  </footer>
+
+  <div class="sticky-bar">
+    <a href="https://wa.me/917741048772?text=%E0%A4%A8%E0%A4%AE%E0%A4%B8%E0%A5%8D%E0%A4%95%E0%A4%BE%E0%A4%B0,%20%E0%A4%AE%E0%A4%B2%E0%A4%BE%20%E0%A4%A1%E0%A4%BF%E0%A4%9C%E0%A4%BF%E0%A4%9F%E0%A4%B2%20%E0%A4%95%E0%A5%8C%E0%A4%B6%E0%A4%B2%E0%A5%8D%E0%A4%AF%20%E0%A4%AC%E0%A5%85%E0%A4%9A%E0%A4%9A%E0%A5%80%20%E0%A4%AE%E0%A4%BE%E0%A4%B9%E0%A4%BF%E0%A4%A4%E0%A5%80%20%E0%A4%B9%E0%A4%B5%E0%A5%80%20%E0%A4%86%E0%A4%B9%E0%A5%87." class="wa-track" target="_blank" rel="noopener">
+      💬 व्हॉट्सॲपवर बॅचची माहिती घ्या
+    </a>
+  </div>
+
+  <script>
+    document.querySelectorAll('.faq-question').forEach(btn => {
+      btn.addEventListener('click', () => {
+        const item = btn.parentElement;
+        const isActive = item.classList.contains('active');
+        document.querySelectorAll('.faq-item').forEach(el => {
+          el.classList.remove('active');
+          el.querySelector('.faq-question span:last-child').textContent = '+';
+        });
+        if (!isActive) {
+          item.classList.add('active');
+          btn.querySelector('span:last-child').textContent = '−';
+        }
+      });
+    });
+
+    document.querySelectorAll('.wa-track').forEach(link => {
+      link.addEventListener('click', () => {
+        if (typeof fbq === 'function') {
+          fbq('track', 'Lead', { content_name: 'WhatsApp Batch Inquiry' });
+        }
+      });
+    });
+  </script>
+</body>
+</html>
